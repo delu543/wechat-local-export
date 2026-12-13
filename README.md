@@ -1,10 +1,10 @@
-# 微信本地数据提取与每日日报助手（WeChat Local Export）
+# 微信本地导出与每日日报
 
-> **当前版本：`0.3.0-dev.1`** ｜ 适配 **GrokBot / Codex / Claude Code** 等本地 AI 代理  
-> 一句话说明：**纯本地只读读取你本机微信 4.x 的聊天数据**——支持一键生成**每日微信情报日报（`daily-digest`）**、按“聊天名 + 时间段”扫描归档文字/图片/语音/文件，以及**语音按顺序直接合成 MP4**。  
-> **绝不操控微信界面 · 不改原版微信 · 不关闭系统 SIP · 数据不出本机。**
+在本机按会话和时间整理聊天、附件与语音，或把当天的重点消息汇成日报。工具以只读方式访问微信数据。
 
----
+**0.3.0-dev.1**　·　GrokBot / Codex / Claude Code　·　macOS 已验证，Windows 为源码预览
+
+[使用指南](GUIDE.md)　·　[Windows 首次使用](docs/WINDOWS_FIRST_RUN.md)　·　[隐私与授权](PRIVACY.md)　·　[文档目录](docs/README.md)
 
 ## 一眼看懂：这个项目能帮你做什么？
 
@@ -126,6 +126,9 @@ https://github.com/delu543/wechat-local-export
 
 ## 手动命令行安装与卸载（给开发者 / 进阶用户）
 
+<details>
+<summary><strong>展开 macOS、Windows 命令和日报参数</strong></summary>
+
 ### macOS
 
 需要 macOS 15+、官方 Mac 微信 4.x、系统 `/usr/bin/python3`（3.9–3.13）及 Xcode Command Line Tools（`xcode-select --install`）：
@@ -170,6 +173,8 @@ python3 <client> daily-digest --chats-file /path/to/focus-chats.txt
 
 ---
 
+</details>
+
 ## 隐私、安全与验证边界
 
 - **只读、不碰界面**：无键盘输入、无鼠标点击、无发消息接口，不需要屏幕录制、辅助功能或麦克风权限。
@@ -198,3 +203,7 @@ python3 <client> daily-digest --chats-file /path/to/focus-chats.txt
 - [产品架构（docs/PRODUCT_ARCHITECTURE.md）](docs/PRODUCT_ARCHITECTURE.md) ｜ [能力矩阵（docs/CAPABILITY_MAP.md）](docs/CAPABILITY_MAP.md)
 - [Windows 新手指南](docs/WINDOWS_FIRST_RUN.md) ｜ [Windows 支持边界](docs/WINDOWS_SUPPORT.md)
 - [隐私边界（PRIVACY.md）](PRIVACY.md) ｜ [安全模型（SECURITY.md）](SECURITY.md) ｜ [第三方组件声明（THIRD_PARTY_NOTICES.md）](THIRD_PARTY_NOTICES.md)
+
+---
+
+[Jasper Project · 全部公开项目](https://github.com/delu543/jasper-projects#readme)
