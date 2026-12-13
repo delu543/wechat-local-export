@@ -1,12 +1,19 @@
-# 微信本地导出与每日日报
+<a id="微信本地导出与每日日报"></a>
+
+# <picture><img src="docs/art/cover.svg" width="100%" alt="微信本地导出与每日日报"></picture>
 
 在本机按会话和时间整理聊天、附件与语音，或把当天的重点消息汇成日报。工具以只读方式访问微信数据。
 
-**0.3.0-dev.1**　·　GrokBot / Codex / Claude Code　·　macOS 已验证，Windows 为源码预览
-
 [使用指南](GUIDE.md)　·　[Windows 首次使用](docs/WINDOWS_FIRST_RUN.md)　·　[隐私与授权](PRIVACY.md)　·　[文档目录](docs/README.md)
 
-## 一眼看懂：这个项目能帮你做什么？
+<sub>0.3.0-dev.1　·　GrokBot / Codex / Claude Code　·　macOS 已验证，Windows 为源码预览</sub>
+
+<a id="一眼看懂这个项目能帮你做什么"></a>
+
+<details>
+<summary><strong>按场景查看导出、日报与分析功能</strong></summary>
+
+## 能做什么
 
 | 核心能力 | 一句话效果 | 典型用法 |
 | --- | --- | --- |
@@ -17,7 +24,11 @@
 
 ---
 
-## 最简单的上手方式（推荐：直接把提示词发给 AI 代理）
+<a id="最简单的上手方式推荐直接把提示词发给-ai-代理"></a>
+
+</details>
+
+## 首次使用
 
 你**不需要自己敲一堆复杂命令**。本仓库自带写给 AI 代理看的完整搭建指南（[GUIDE.md](GUIDE.md) 与 [AGENTS.md](AGENTS.md)），把下面对应系统的提示词直接复制发给 **GrokBot / Codex / Claude Code**，需要你点头授权或登录微信时，它会一步步提示你。
 
@@ -84,7 +95,9 @@ https://github.com/delu543/wechat-local-export
 
 ---
 
-## 日常直接对话怎么用？
+<a id="日常直接对话怎么用"></a>
+
+## 日常用法
 
 初始化完成后，保持官方微信打开，平时用自然语言就能指挥 AI：
 
@@ -108,7 +121,9 @@ https://github.com/delu543/wechat-local-export
 
 ---
 
-## 支持导出与分析哪些内容？
+<a id="支持导出与分析哪些内容"></a>
+
+## 导出和分析范围
 
 | 类型 | 当前能力 |
 | --- | --- |
@@ -124,7 +139,9 @@ https://github.com/delu543/wechat-local-export
 
 ---
 
-## 手动命令行安装与卸载（给开发者 / 进阶用户）
+<a id="手动命令行安装与卸载给开发者--进阶用户"></a>
+
+## 手动安装与卸载
 
 <details>
 <summary><strong>展开 macOS、Windows 命令和日报参数</strong></summary>
