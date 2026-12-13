@@ -4,7 +4,7 @@
 
 在本机按会话和时间整理聊天、附件与语音，或把当天的重点消息汇成日报。工具以只读方式访问微信数据。
 
-[使用指南](GUIDE.md)　·　[Windows 首次使用](docs/WINDOWS_FIRST_RUN.md)　·　[隐私与授权](PRIVACY.md)　·　[文档目录](docs/README.md)
+[使用指南](docs/GUIDE.md)　·　[Windows 首次使用](docs/WINDOWS_FIRST_RUN.md)　·　[隐私与授权](PRIVACY.md)　·　[文档目录](docs/README.md)
 
 <sub>0.3.0-dev.1　·　GrokBot / Codex / Claude Code　·　macOS 已验证，Windows 为源码预览</sub>
 
@@ -30,7 +30,7 @@
 
 ## 首次使用
 
-你**不需要自己敲一堆复杂命令**。本仓库自带写给 AI 代理看的完整搭建指南（[GUIDE.md](GUIDE.md) 与 [AGENTS.md](AGENTS.md)），把下面对应系统的提示词直接复制发给 **GrokBot / Codex / Claude Code**，需要你点头授权或登录微信时，它会一步步提示你。
+你**不需要自己敲一堆复杂命令**。本仓库自带写给 AI 代理看的完整搭建指南（[docs/GUIDE.md](docs/GUIDE.md) 与 [AGENTS.md](AGENTS.md)），把下面对应系统的提示词直接复制发给 **GrokBot / Codex / Claude Code**，需要你点头授权或登录微信时，它会一步步提示你。
 
 ### 方式 A：macOS 用户（Apple Silicon M 芯片 + 官方微信 4.1.x，实机已完整验证）
 
@@ -46,7 +46,7 @@ https://github.com/delu543/wechat-local-export
 
 请你按以下顺序执行：
 1. 把仓库克隆到本机干净目录（若已有本地目录先检查，不要覆盖已有改动）。
-2. 完整阅读根目录的 GUIDE.md 和 AGENTS.md，严格遵守安全边界（只读、不操控微信界面、不改原版微信、不上传聊天内容）。
+2. 完整阅读 docs/GUIDE.md 和根目录的 AGENTS.md，严格遵守安全边界（只读、不操控微信界面、不改原版微信、不上传聊天内容）。
 3. 先运行 ./scripts/codex_bootstrap.sh doctor 检查环境；环境满足后运行 ./scripts/codex_bootstrap.sh install 完成私有运行环境、Swift 工具和 Skill 安装。
 4. 安装完成后停下来向我汇报结果，不要自动进入微信密钥初始化阶段，等我下一步指令。
 ```
@@ -214,7 +214,7 @@ python3 <client> daily-digest --chats-file /path/to/focus-chats.txt
 
 更多技术细节请参阅：
 
-- [AI 代理完整搭建指南（GUIDE.md）](GUIDE.md) — 面向 GrokBot / Codex / Claude Code 的完整技术手册
+- [AI 代理完整搭建指南（docs/GUIDE.md）](docs/GUIDE.md) — 面向 GrokBot / Codex / Claude Code 的完整技术手册
 - [版本更新日志（CHANGELOG.md）](CHANGELOG.md) — `0.3.0-dev.1` 更新明细
 - [AI 代理操作约束（AGENTS.md）](AGENTS.md) — 安装与交互安全边界
 - [产品架构（docs/PRODUCT_ARCHITECTURE.md）](docs/PRODUCT_ARCHITECTURE.md) ｜ [能力矩阵（docs/CAPABILITY_MAP.md）](docs/CAPABILITY_MAP.md)

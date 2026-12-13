@@ -1,6 +1,6 @@
 # 微信工具文档
 
-[返回首页](../README.md) · [使用指南](../GUIDE.md) · [隐私范围](../PRIVACY.md)
+[返回首页](../README.md) · [使用指南](GUIDE.md) · [隐私范围](../PRIVACY.md)
 
 ## 选择适用的流程
 
